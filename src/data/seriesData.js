@@ -5,7 +5,7 @@ export const profiles = [
 ];
 
 export const contactDetails = {
-  email: 'princevishwakarma1222@gmail.com',
+  email: 'princevishwakarma405@gmail.com',
   phone: '+917275723805',
   phoneLabel: '+91 7275723805',
 };
