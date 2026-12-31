@@ -2,17 +2,20 @@ import { lazy, Suspense, useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import {
   ArrowDown, ArrowUpRight, Check, Copy, ExternalLink, FileDown,
-  Mail, MoveUpRight, RotateCcw, Upload, X,
+  Mail, MoveUpRight, Phone, RotateCcw, Upload, X,
 } from 'lucide-react';
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
-import { projects, socialLinks } from './data/seriesData';
+import {
+  achievements, certifications, contactDetails, education, projects, skillGroups, socialLinks,
+} from './data/seriesData';
 
 const NeuralCanvas = lazy(() => import('./components/NeuralCanvas'));
-const emailAddress = 'princevishwakarma405@gmail.com';
+const emailAddress = contactDetails.email;
+const phoneNumber = contactDetails.phone;
 const chapters = [
-  { number: '01', label: 'FACE', progress: 0 },
-  { number: '02', label: 'NEURAL CORE', progress: 0.22 },
-  { number: '03', label: 'SYSTEMS', progress: 0.48 },
+  { number: '01', label: 'INTRO', progress: 0 },
+  { number: '02', label: 'SKILLS', progress: 0.22 },
+  { number: '03', label: 'EDUCATION', progress: 0.48 },
   { number: '04', label: 'PROJECTS', progress: 0.74 },
   { number: '05', label: 'CONTACT', progress: 0.91 },
 ];
@@ -26,9 +29,9 @@ const socialIcons = {
 function Header({ portraitSrc, onPortraitChange, onNavigate }) {
   const fileInput = useRef(null);
   const nav = [
-    { label: 'Face', progress: 0 },
-    { label: 'Neural', progress: 0.22 },
-    { label: 'Systems', progress: 0.48 },
+    { label: 'Intro', progress: 0 },
+    { label: 'Skills', progress: 0.22 },
+    { label: 'Education', progress: 0.48 },
     { label: 'Projects', progress: 0.74 },
     { label: 'Contact', progress: 0.91 },
   ];
@@ -146,43 +149,65 @@ function StoryTimeline({
         </div>
         <div className="story-grain" />
         <div className="story-beats">
-          <Beat className="story-beat--intro" beatRef={(element) => { sceneRefs.current[0] = element; }} tag="AI / ML & SYSTEMS ENGINEER">
+          <Beat className="story-beat--intro" beatRef={(element) => { sceneRefs.current[0] = element; }} tag="AI / ML · AGENTIC SYSTEMS">
             <h1 className="hero-name"><span>PRINCE</span><span>VISHWAKARMA</span></h1>
-            <h2 className="hero-promise">Engineering intelligence<br />from first principles<span>.</span></h2>
-            <p className="beat-copy">C++, Python, agent workflows &amp; production-minded machine learning systems.</p>
-            <span className="intro-index"><ArrowDown size={14} /> SCROLL WHEEL TO PLAY</span>
+            <h2 className="hero-promise">Building useful AI<br />for real-world workflows<span>.</span></h2>
+            <p className="beat-copy">B.Tech CSE at LPU · Python · C++ · Computer Vision</p>
+            <span className="intro-index"><ArrowDown size={14} /> SCROLL TO EXPLORE</span>
           </Beat>
 
-          <Beat className="story-beat--manifesto" beatRef={(element) => { sceneRefs.current[1] = element; }} tag="SYSTEMS & KERNELS">
-            <h2>Beyond API wrappers.<br />Deep into weights, C++ kernels &amp; latency.</h2>
-            <p className="beat-copy">PyTorch · C++ · Custom inference engines · Quantization</p>
-          </Beat>
-
-          <Beat className="story-beat--benchmarks" beatRef={(element) => { sceneRefs.current[2] = element; }} tag="PRODUCTION SCALE">
-            <h2>Build for the real world.<br />Measure what matters.</h2>
-            <p className="beat-copy">A portfolio of working systems, evaluated by what they do—not invented speed claims.</p>
-            <div className="metric-chips">
-              <span><b>15</b> ADK CONCEPTS</span>
-              <span><b>04</b> CONNECTED MODULES</span>
-              <span><b>03</b> INPUT MODES</span>
+          <Beat className="story-beat--manifesto" beatRef={(element) => { sceneRefs.current[1] = element; }} tag="SKILLS & TECHNOLOGIES">
+            <h2>Computer vision.<br />Agentic AI.</h2>
+            <div className="skill-profile">
+              {skillGroups.map((group) => (
+                <div className="skill-profile__row" key={group.title}>
+                  <span>{group.title}</span>
+                  <p>{group.skills.join(' · ')}</p>
+                </div>
+              ))}
             </div>
           </Beat>
 
-          <Beat className="story-beat--projects" beatRef={(element) => { sceneRefs.current[3] = element; }} tag="SELECTED WORKS">
-            <h2>Systems, made<br />to meet the moment.</h2>
+          <Beat className="story-beat--education" beatRef={(element) => { sceneRefs.current[2] = element; }} tag="EDUCATION & RECOGNITION">
+            <h2>A computer science foundation.<br />Built by learning and doing.</h2>
+            <div className="education-records">
+              {education.map((record) => (
+                <article className="education-record" key={record.id}>
+                  <strong>{record.result}</strong>
+                  <h3>{record.degree}</h3>
+                  <p>{record.institution}</p>
+                  <span>{record.period}</span>
+                  <span>{record.location}</span>
+                </article>
+              ))}
+            </div>
+            <div className="resume-notes">
+              <section>
+                <span>CERTIFICATIONS</span>
+                <p>{certifications.map(({ title, issuer }) => `${title} · ${issuer}`).join(' / ')}</p>
+              </section>
+              <section>
+                <span>ACHIEVEMENTS & PRACTICE</span>
+                <p>{achievements.join(' · ')}</p>
+              </section>
+            </div>
+          </Beat>
+
+          <Beat className="story-beat--projects" beatRef={(element) => { sceneRefs.current[3] = element; }} tag="PROJECTS FROM MY RESUME">
+            <h2>Three projects.<br />Real problems to solve.</h2>
             <div className="project-index">
               {projects.map((project, index) => (
                 <button key={project.id} type="button" onClick={() => onProjectOpen(project)}>
                   <span>{String(index + 1).padStart(2, '0')}</span>
                   <span className="project-index__title">{project.title}</span>
-                  <span className="project-index__category">{project.category}</span>
+                  <span className="project-index__category">{project.category} · {project.period}</span>
                   <ArrowUpRight size={16} />
                 </button>
               ))}
             </div>
           </Beat>
 
-          <Beat className="story-beat--finale" beatRef={(element) => { sceneRefs.current[4] = element; }} tag="PRINCE · AI / ML & SYSTEMS ENGINEER">
+          <Beat className="story-beat--finale" beatRef={(element) => { sceneRefs.current[4] = element; }} tag="PRINCE · B.TECH CSE · LPU">
             <Finale onReplay={onReplay} />
           </Beat>
         </div>
@@ -241,7 +266,7 @@ function CaseStudyDrawer({ project, onClose }) {
     }}>
       <aside className="case-drawer" role="dialog" aria-modal="true" aria-labelledby="case-title">
         <button className="drawer-close" onClick={onClose} aria-label="Close case study"><X size={19} /></button>
-        <div className="case-drawer__topline"><span>ENGINEERING CASE STUDY</span><span>{project.category}</span></div>
+        <div className="case-drawer__topline"><span>PROJECT CASE STUDY</span><span>{project.category} · {project.period}</span></div>
         <h2 id="case-title">{project.title}<span>.</span></h2>
         <p className="case-summary">{project.summary}</p>
         <div className="case-detail-grid">
@@ -256,16 +281,16 @@ function CaseStudyDrawer({ project, onClose }) {
         </div>
         <ArchitectureDiagram steps={project.architectureSteps} />
         <div className="benchmark-table-wrap">
-          <span className="case-label">03 / BENCHMARKS & EVIDENCE</span>
+          <span className="case-label">03 / PROJECT DETAILS</span>
           <table className="benchmark-table">
-            <thead><tr><th>Signal</th><th>Observed / reported</th></tr></thead>
+            <thead><tr><th>Area</th><th>Resume details</th></tr></thead>
             <tbody>
-              {project.benchmarkRows.map(([name, value]) => (
+              {project.detailRows.map(([name, value]) => (
                 <tr key={name}><td>{name}</td><td>{value}</td></tr>
               ))}
             </tbody>
           </table>
-          <p className="benchmark-note">Performance figures are included only when measured and published.</p>
+          <p className="benchmark-note">No latency or accuracy benchmarks were listed in the resume.</p>
         </div>
         <div className="case-stack">
           <span className="case-label">TOOLS IN THE BUILD</span>
@@ -313,7 +338,7 @@ function Finale({ onReplay }) {
   return (
     <div className="finale-content">
       <h2>Let’s build<br /><em>something extraordinary.</em></h2>
-      <p>Thoughtful systems start with a good conversation.</p>
+      <p>Computer Science &amp; Engineering · Lovely Professional University</p>
       <div className="finale-actions">
         <a className="contact-primary" href={`mailto:${emailAddress}?subject=Let%27s%20build%20something`}>
           Let’s talk <ArrowUpRight size={17} />
@@ -338,6 +363,9 @@ function Finale({ onReplay }) {
             </a>
           );
         })}
+        <a href={`tel:${phoneNumber}`} aria-label={`Call ${contactDetails.phoneLabel}`}>
+          <Phone size={16} /> {contactDetails.phoneLabel}
+        </a>
       </div>
       <span className="finale-credit">© {new Date().getFullYear()} PRINCE VISHWAKARMA</span>
     </div>

@@ -532,12 +532,12 @@ a:focus-visible {
   transition: text-shadow 100ms linear;
 }
 
-.story-beat--benchmarks {
-  width: min(680px, 52vw);
+.story-beat--education {
+  width: min(760px, 58vw);
 }
 
-.story-beat--benchmarks h2 {
-  font-size: clamp(40px, 5.2vw, 72px);
+.story-beat--education h2 {
+  font-size: clamp(30px, 3.4vw, 46px);
 }
 
 .metric-chips {
@@ -1321,7 +1321,7 @@ a:focus-visible {
   }
 
   .story-beat--manifesto,
-  .story-beat--benchmarks,
+  .story-beat--education,
   .story-beat--projects {
     width: min(640px, 57vw);
   }
@@ -1510,7 +1510,7 @@ a:focus-visible {
 
   .story-beat,
   .story-beat--manifesto,
-  .story-beat--benchmarks,
+  .story-beat--education,
   .story-beat--projects {
     bottom: 100px;
     left: 24px;
@@ -1530,7 +1530,7 @@ a:focus-visible {
     line-height: 1.04;
   }
 
-  .story-beat--benchmarks h2,
+  .story-beat--education h2,
   .story-beat--projects h2 {
     font-size: clamp(36px, 9.5vw, 50px);
   }
@@ -1897,7 +1897,7 @@ body {
 }
 
 .story-beat--manifesto,
-.story-beat--benchmarks {
+.story-beat--education {
   width: min(760px, 58vw);
 }
 
@@ -1922,8 +1922,7 @@ body {
   max-width: 840px;
 }
 
-.story-beat--manifesto h2,
-.story-beat--benchmarks h2 {
+.story-beat--manifesto h2 {
   font-size: clamp(38px, 4.65vw, 68px);
 }
 
@@ -2147,7 +2146,7 @@ body {
   }
 
   .story-beat--manifesto,
-  .story-beat--benchmarks,
+  .story-beat--education,
   .story-beat--projects,
   .story-beat--finale {
     width: min(680px, 65vw);
@@ -2192,7 +2191,7 @@ body {
   .story-beat,
   .story-beat--intro,
   .story-beat--manifesto,
-  .story-beat--benchmarks,
+  .story-beat--education,
   .story-beat--projects,
   .story-beat--finale {
     top: 55%;
@@ -2215,7 +2214,7 @@ body {
 
   .story-beat h2,
   .story-beat--manifesto h2,
-  .story-beat--benchmarks h2,
+  .story-beat--education h2,
   .story-beat--projects h2 {
     margin: 13px 0 10px;
     font-size: clamp(32px, 8.6vw, 43px);
@@ -2891,5 +2890,157 @@ body {
     background:
       radial-gradient(ellipse at 88% 0%, rgba(255, 83, 30, 0.13), transparent 37%),
       #101113;
+  }
+}
+
+.skill-profile {
+  display: grid;
+  gap: 8px;
+  margin-top: 17px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.skill-profile__row {
+  display: grid;
+  grid-template-columns: minmax(130px, 0.36fr) 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.skill-profile__row > span,
+.resume-notes section > span {
+  color: #ff9860;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.skill-profile__row p {
+  margin: 0;
+  color: #d0c6be;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+.education-records {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.education-record {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+  padding: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  background: rgba(15, 16, 18, 0.69);
+  backdrop-filter: blur(8px);
+}
+
+.education-record strong {
+  color: #ff9a54;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.education-record h3,
+.education-record p {
+  margin: 0;
+}
+
+.education-record h3 {
+  color: #f3eee9;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.education-record p {
+  color: #c9bfb7;
+  font-size: 8px;
+  line-height: 1.4;
+}
+
+.education-record > span {
+  color: #93877e;
+  font-family: var(--mono);
+  font-size: 7px;
+  line-height: 1.4;
+}
+
+.resume-notes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.resume-notes section {
+  min-width: 0;
+}
+
+.resume-notes section p {
+  margin: 5px 0 0;
+  color: #c9bfb7;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+@media (max-width: 620px) {
+  .story-beat--education {
+    top: 43%;
+  }
+
+  .story-beat--education h2 {
+    margin: 9px 0;
+    font-size: clamp(25px, 6.6vw, 32px);
+  }
+
+  .skill-profile {
+    gap: 7px;
+    margin-top: 12px;
+    padding-top: 10px;
+  }
+
+  .skill-profile__row {
+    grid-template-columns: 98px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .skill-profile__row p {
+    font-size: 9px;
+  }
+
+  .education-records {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 9px;
+  }
+
+  .education-record:last-child {
+    grid-column: span 2;
+  }
+
+  .education-record {
+    gap: 4px;
+    padding: 8px;
+  }
+
+  .education-record strong {
+    font-size: 12px;
+  }
+
+  .resume-notes {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-top: 9px;
+  }
+
+  .resume-notes section p {
+    font-size: 8px;
   }
 }

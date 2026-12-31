@@ -4,28 +4,32 @@ export const profiles = [
   { name: 'Guest', initials: '✦', tone: 'gold', description: 'Surprise me' },
 ];
 
+export const contactDetails = {
+  email: 'princevishwakarma1222@gmail.com',
+  phone: '+917275723805',
+  phoneLabel: '+91 7275723805',
+};
+
 export const projects = [
   {
     id: 'krishivani',
     title: 'KrishiVani',
-    category: 'Multimodal AI · AI for Bharat',
-    metric: 'VOICE · IMAGE · TEXT',
-    architectureSteps: ['WhatsApp / Twilio', 'FastAPI webhook', 'Typed AI agent', 'Gemini / Bhashini'],
-    benchmarkRows: [
-      ['Input modes', 'Text · voice · image'],
-      ['Interaction channel', 'WhatsApp workflow'],
-      ['Published latency / accuracy', 'Not measured'],
+    category: 'Multimodal agronomy agent',
+    period: 'Jul 2026',
+    architectureSteps: ['WhatsApp / Twilio', 'Async FastAPI', 'Antigravity ADK', 'Gemini Pro Vision / Bhashini'],
+    detailRows: [
+      ['Channel & audience', 'WhatsApp-native service for Indian smallholder farmers'],
+      ['AI pipeline', 'Specification-driven ADK · Gemini Pro Vision · Bhashini'],
+      ['Processing', 'Crop images · regional speech'],
+      ['Reliability', 'Async FastAPI webhooks · zero-disk byte-stream buffers'],
     ],
-    match: '98% match',
-    year: '2026',
     image: 'https://images.unsplash.com/photo-1586772002130-b0f3daa6288b?auto=format&fit=crop&w=1000&q=85',
     imagePosition: 'center 55%',
     accent: '#e5a84b',
-    summary: 'A multimodal agronomy assistant designed to make crop guidance feel as accessible as sending a WhatsApp message.',
-    problem: 'Farmers can face language and access barriers when looking for timely help with crop issues. KrishiVani explores a familiar, low-friction way to ask for guidance with a voice note, text, or crop photo.',
-    architecture: 'FastAPI webhook → typed agent orchestration → Gemini Vision or speech translation service → WhatsApp response.',
-    impact: 'Combines image, voice, and text inputs in one conversational workflow. Built for the AI for Bharat Hackathon.',
-    stack: ['Python', 'FastAPI', 'Gemini Vision', 'Bhashini', 'Twilio'],
+    summary: 'A fault-tolerant, WhatsApp-native AI agent bringing voice-based, localized crop-disease guidance to Indian smallholder farmers.',
+    problem: 'Make localized crop-disease diagnostics and actionable remedies accessible through a familiar WhatsApp and voice workflow.',
+    architecture: 'Twilio WhatsApp webhooks → asynchronous FastAPI handling → Antigravity ADK orchestration → Gemini Pro Vision and Bhashini for image and regional-speech processing.',
+    stack: ['Python', 'FastAPI', 'Antigravity ADK', 'Google Gemini Pro Vision', 'Bhashini API', 'Twilio Webhooks'],
     github: 'https://github.com/Princevish-dev/KrishiVani',
     demo: '',
     mark: 'KV',
@@ -33,24 +37,21 @@ export const projects = [
   {
     id: 'agent-saathi',
     title: 'Agent Saathi',
-    category: 'Multi-agent systems · AI companion',
-    metric: '15 ADK CONCEPTS',
-    architectureSteps: ['User prompt', 'Agent orchestration', 'Tools · sessions · memory', 'Personalized response'],
-    benchmarkRows: [
-      ['ADK concepts', '15 implemented'],
-      ['Agent patterns', 'Sequential · parallel · loop'],
-      ['Published latency / accuracy', 'Not measured'],
+    category: 'Multi-agent AI companion',
+    period: 'Apr 2026',
+    architectureSteps: ['User request', 'Gemini agents', 'ADK · MCP tools', 'Memory · A2A'],
+    detailRows: [
+      ['ADK concepts', '15 advanced concepts implemented'],
+      ['Agent patterns', 'Sequential · parallel · loop-based'],
+      ['System capabilities', 'Long-term memory · context compaction · A2A · long-running-operation observability'],
     ],
-    match: '98% match',
-    year: '2026',
     image: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?auto=format&fit=crop&w=1000&q=85',
     imagePosition: 'center 45%',
     accent: '#9e7cff',
-    summary: 'A thoughtful multi-agent companion for emotional support, personalized study planning, and community impact.',
-    problem: 'People often need different kinds of support at different moments. Agent Saathi brings focused experiences together in a modular system rather than treating every request as the same conversation.',
-    architecture: 'Gemini-powered agents coordinate sequential, parallel, and looping workflows with tools, sessions, and memory.',
-    impact: 'Implements 15 Agent Development Kit concepts, including orchestration, tools, memory, observability, and evaluation.',
-    stack: ['Python', 'Gemini', 'ADK', 'MCP', 'Pydantic'],
+    summary: 'A Google Gemini-powered multi-agent companion for personalized study planning, emotional support, and community outreach.',
+    problem: 'Automate three distinct workflows—personalized study planning, emotional support, and community outreach—with a coordinated multi-agent system.',
+    architecture: 'Google Gemini agents use sequential, parallel, and loop-based ADK patterns with custom tools and Model Context Protocol (MCP) tools.',
+    stack: ['Python', 'Google Gemini AI', 'Agent Development Kit (ADK)', 'MCP Tools'],
     github: 'https://github.com/Princevish-dev/agent-saathi',
     demo: '',
     mark: 'AS',
@@ -58,95 +59,75 @@ export const projects = [
   {
     id: 'growthos',
     title: 'GrowthOS',
-    category: 'AI marketing suite · Hackathon build',
-    metric: '4 CONNECTED MODULES',
-    architectureSteps: ['Brief + context', 'Gemini modules', 'Content · ads · intel', 'ROI dashboard'],
-    benchmarkRows: [
-      ['Connected modules', '4'],
-      ['Workflow focus', 'Content · ads · insights · ROI'],
-      ['Published latency / accuracy', 'Not measured'],
+    category: 'AI marketing automation suite',
+    period: 'Aug 2026',
+    architectureSteps: ['Long-form content', 'Gemini generation', 'Competitor insights', 'Ad Studio · ROI'],
+    detailRows: [
+      ['Content workflow', 'Platform-ready social assets · ad copy'],
+      ['Competitor pipeline', 'Market sentiment informs targeted generation'],
+      ['Product tools', 'Analytics dashboard · Ad Studio · live HTML pages · financial ROI'],
     ],
-    match: '97% match',
-    year: '2026',
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85',
     imagePosition: 'center 50%',
     accent: '#57b7b2',
-    summary: 'An execution-focused marketing workspace that connects content, ads, competitor insights, and ROI.',
-    problem: 'Marketing work is spread across disconnected tasks. GrowthOS turns one brief into connected workflows for publishing, campaign creation, competitor research, and measurement.',
-    architecture: 'Streamlit experience → Gemini-powered modules → shared context between content, ad, competitor, and ROI workflows.',
-    impact: 'Four connected modules: content repurposing, ad studio, competitor intelligence, and ROI dashboard.',
-    stack: ['Python', 'Streamlit', 'Gemini', 'HTML', 'Analytics'],
+    summary: 'An end-to-end marketing automation platform that turns long-form content and competitor insights into campaign assets.',
+    problem: 'Repurpose long-form content into platform-optimized social posts and ad copy, while using competitor sentiment to inform targeted generation.',
+    architecture: 'Python and Streamlit interface → Google Gemini AI generation → competitor-intelligence pipeline → real-time analytics dashboard and Ad Studio.',
+    stack: ['Python', 'Streamlit', 'Google Gemini AI', 'BeautifulSoup4', 'Pandas'],
     github: 'https://github.com/Princevish-dev/ai-for-marketers-hackathon-vishwak',
     demo: '',
     mark: 'GO',
   },
-  {
-    id: 'engageearth',
-    title: 'EngageEarth',
-    category: 'Sustainability · Digital impact',
-    metric: 'COMMUNITY IMPACT',
-    architectureSteps: ['Community input', 'React experience', 'Interactive tools', 'Shared action'],
-    benchmarkRows: [
-      ['Project state', 'Ongoing build'],
-      ['Product focus', 'Sustainability · community'],
-      ['Published latency / accuracy', 'Not measured'],
-    ],
-    match: '96% match',
-    year: '2026',
-    image: 'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=85',
-    imagePosition: 'center 50%',
-    accent: '#75b96b',
-    summary: 'A sustainability-focused digital hub connecting community engagement with practical environmental action.',
-    problem: 'Environmental action can feel abstract without accessible ways to learn, participate, and see progress. EngageEarth is being built to make that participation more approachable.',
-    architecture: 'A web-first experience with interactive tools, community features, and a deployment workflow designed to grow with the project.',
-    impact: 'An ongoing build focused on turning sustainability information into community participation.',
-    stack: ['React', 'JavaScript', 'APIs', 'Netlify', 'GitHub Actions'],
-    github: 'https://github.com/Princevish-dev',
-    demo: '',
-    mark: 'EE',
-  },
-];
-
-export const episodes = [
-  {
-    episode: 'S1:E1',
-    title: 'A foundation in engineering',
-    subtitle: 'B.Tech · Lovely Professional University',
-    description: 'Building a strong base in computer science, mathematics, and the fundamentals behind intelligent systems.',
-    icon: 'cap',
-  },
-  {
-    episode: 'S1:E2',
-    title: 'The first-principles habit',
-    subtitle: 'Algorithms · Problem solving',
-    description: 'Dry-running ideas on paper, learning how systems behave, and treating code as the final expression of clear thinking.',
-    icon: 'code',
-  },
-  {
-    episode: 'S1:E3',
-    title: 'AI for Bharat',
-    subtitle: 'Hackathon · KrishiVani',
-    description: 'Exploring multimodal AI and a WhatsApp-first interface to make agronomy guidance more accessible.',
-    icon: 'spark',
-  },
-  {
-    episode: 'S1:E4',
-    title: 'Build in the open',
-    subtitle: 'Open source · EngageEarth',
-    description: 'Growing through community, shipping practical projects, and connecting software with real-world impact.',
-    icon: 'globe',
-  },
 ];
 
 export const skillGroups = [
-  { title: 'Languages', icon: 'code', skills: ['Python', 'C++', 'JavaScript'] },
-  { title: 'AI & Agents', icon: 'brain', skills: ['Gemini', 'Agent Development Kit', 'Multi-agent systems', 'Bhashini'] },
-  { title: 'Systems & Tools', icon: 'terminal', skills: ['FastAPI', 'GitHub Actions', 'Playwright', 'Arduino'] },
-  { title: 'Web & Product', icon: 'layers', skills: ['React', 'Streamlit', 'APIs', 'Netlify'] },
+  { title: 'Languages', skills: ['Python', 'C++'] },
+  { title: 'AI & Machine Learning', skills: ['Computer Vision', 'Bhashini ASR/TTS', 'Prompt Engineering'] },
+  { title: 'Agentic AI & Frameworks', skills: ['Antigravity ADK', 'Model Context Protocol (MCP)', 'Streamlit'] },
+  { title: 'Core Competencies', skills: ['DSA', 'DBMS', 'OOP', 'System Architecture'] },
+  { title: 'Tools & DevOps', skills: ['Git/GitHub', 'GitHub Actions', 'Docker', 'Jira'] },
+];
+
+export const education = [
+  {
+    id: 'btech',
+    degree: 'B.Tech · Computer Science & Engineering',
+    institution: 'Lovely Professional University',
+    location: 'Phagwara, Punjab',
+    period: 'Aug 2025 – Present',
+    result: 'CGPA 7.16',
+  },
+  {
+    id: 'intermediate',
+    degree: 'Intermediate · PCM',
+    institution: 'Yashoda Inter College',
+    location: 'Ghazipur, Uttar Pradesh',
+    period: 'Apr 2023 – May 2024',
+    result: '84.84%',
+  },
+  {
+    id: 'matriculation',
+    degree: 'Matriculation',
+    institution: 'Swami Vivekanand UMV',
+    location: 'Ghazipur, Uttar Pradesh',
+    period: 'Apr 2021 – May 2022',
+    result: '81.33%',
+  },
+];
+
+export const certifications = [
+  { title: 'Python Programming Course: Beginner to Advanced', issuer: 'GUVI' },
+  { title: 'Complete Generative AI & Prompt Engineering Course', issuer: 'GUVI' },
+  { title: 'CS107: C++ Programming', issuer: 'Saylor University' },
+];
+
+export const achievements = [
+  'Participated in the AI for Marketers Hackathon on HackIndia.',
+  'Solving DSA problems on LeetCode and other coding platforms.',
 ];
 
 export const socialLinks = [
   { name: 'GitHub', href: 'https://github.com/Princevish-dev', icon: 'github' },
   { name: 'LinkedIn', href: 'https://www.linkedin.com/in/prince-vishwakarma405', icon: 'linkedin' },
-  { name: 'Email', href: 'mailto:princevishwakarma405@gmail.com', icon: 'mail' },
+  { name: 'Email', href: `mailto:${contactDetails.email}`, icon: 'mail' },
 ];
